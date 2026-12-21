@@ -1,0 +1,59 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>QuakeWorld for Freshies</title>
+<link href="default.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+<table class="content">
+<tr><td><h2>Quick guide</td>
+</tr><tr><td><hr><br>
+
+<h5>Step 1: Downloading QuakeWorld</h5>
+
+In order to be able to play Quake on the internet you have to download and install QuakeWorld, which
+was designed specifically for that purpose - internet play. Basically
+QuakeWorld is a new client that improves the netcode of Quake dramatically
+and also adds some new features like player prediction and <a href="jumping.html">bunnyhopping</a>.
+
+<br><br>
+Since finding and configuring all the files you need to play QW can be quite a pain for newcomers, there is a solution. 
+<a href="http://equake.quakeworld.nu/" target="_blank">eQuake</a> is a handy installer that contains basically everything you need in order to play: <a href="http://www.fuhquake.net/" target="_blank">FuhQuake</a> client, PAK-files, maps, textures, locs, scripts and a lot more. 
+All put together to supply beginners as well as veterans with an easy-to-use QW installation. Get <a href="http://equake.quakeworld.nu/" target="_blank">eQuake</a> now!
+
+
+<h5>Step 2: Configuring</h5>
+
+eQuake comes together with configs that use the most common and optimized settings. However there might be a few things you may want to change to suit your needs, like movement/weapon keys, sensitivity, graphics settings etc.
+
+<br><br>The configs that FuhQuake uses are stored in fuhquake\configs, so go there and edit your config. Please refer to the <a href="http://fuhquake.quakeworld.nu/" target="_blank">FuhQuake Online Manual</a> if you want an explanation on all of the variables in the config.
+
+<br><br>You can also edit your config via the QW console (loaded upon start, or bring it down with the tilde (~) key).
+Load your config with the <span class="code">cfg_load</span> command, e.g <span class="code">cfg_load gl</span>. Change the settings to suit your needs, and when you've done editing you'll need to save your config. This is done with the <span class="code">cfg_save</span> command, e.g <span class="code">cfg_save gl</span>.
+
+
+<h5>Step 3: Connecting to a server</h5>
+
+Connecting to a server can be done in two ways. Either via the console or more easily
+through an external server browser. You might already know a server IP that you got on IRC
+for example. To connect to the server through the console just type <span class="code">connect
+[ip:port]</span>. If you don't specify a port it will try to use 27500, which is the standard port for QW servers. Most servers use 275xx as ports.
+Addresses that you have copied under windows can be pasted with Ctrl+V in QW, so you don't have to type it manually all the time.
+
+<br><br>For a beginner connecting via a server browser is for sure much easier.
+A good server browser that supports QW is <b><a href="http://www.udpsoft.com/eye/" target="_blank">The All-Seeing Eye</a></b>, download it, it's free!
+
+<br>During the installation of All-Seeing Eye you're asked to add all your installed games to the games list.
+Otherwise just go to "View > Options > Games" and add QuakeWorld to the list. Press F5 to update the server list. All-Seeing Eye will look for the location of qwcl/glqwcl executables, just point it to the Fuhquake (or whatever client you want to use) executables instead.
+<br>Connecting works just the same way as with other games in The All-Seeing Eye, just click and join! 
+
+<br><br>The main window should now look something like this:
+
+<br><br><img src="gfx/ase.jpg">
+
+<br><br>From here on you should be able to play QW on your own. We hope that
+you have a lot of fun and enjoy it. If you want to know more about QW,
+how it works and what can be done with it head over to our next section.
+
+</body>
+</html>

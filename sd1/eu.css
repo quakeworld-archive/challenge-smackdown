@@ -1,0 +1,479 @@
+BODY 			{
+      		  font-size: 10pt;
+		        font-family: Arial;
+		        color: #FFFFFF;
+		        background: #000000;
+			}
+BLOCKQUOTE 		{
+				font-size : 10pt;
+				font-family: Arial;
+				color : #4D94DD;
+			}
+A			{
+				Color : 6496FF;
+				Font-Family : Arial;
+				Font-Size : 13;
+				Font-Style : normal;
+				Font-Variant : normal;
+				Font-Weight : none;
+				Text-Decoration : none;
+			}
+A:hover		{
+				Color : C8C8C8;
+				Font-Family : Arial;
+				Font-Size : 13;
+				Font-Style : normal;
+				Font-Variant : normal;
+				Font-Weight : none;
+				Text-Decoration : none;
+			}
+
+TD			{
+
+      		  font-size: 10pt;
+		        font-family: Arial;
+		        color: #FFFFFF;
+			}
+.articleDate {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+}
+
+
+
+.articleAuthor {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+}
+
+
+.articleAuthor A:link{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: none;
+}
+
+
+.articleAuthor A:visited{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: none;
+}
+
+
+.articleAuthor A:active{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: none;
+}
+
+
+.articleAuthor A:hover{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: underline;
+}
+
+
+
+.headline {
+        font-size: 14pt;
+        font-family: Arial Black;
+        text-decoration: none;
+        color: #FFFFFF;
+        background: none;
+}
+
+.articleBody {
+        font-size: 10pt;
+        font-family: Arial;
+        color: #FFFFFF;
+        background: none;
+}
+
+.quoted {
+        font-size: 10pt;
+        font-family: Arial;
+        color: lightgrey;
+        background: none;
+}
+
+.redquoted {
+        font-size: 10pt;
+        font-family: Arial;
+        color: red;
+        background: none;
+}
+
+.newsTitle {
+        font-size: 22pt;
+        font-family: Arial Black;
+        color: #FFFFFF;
+        background: none;
+}
+
+.columnistTitle {
+        font-size: 18pt;
+        font-family: Arial Black;
+        color: #0033FF;
+        background: none;
+}
+
+.linksHeading {
+        font-size: 10pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #FFFFFF;
+        background: none;
+}
+
+.linksSubheading {
+        font-size: 10pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #C0C0C0;
+        background: none;
+}
+
+.smallLinks A {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #0066FF;
+        text-decoration: underline;
+}
+.smallLinks A:link {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #3882F1;
+        text-decoration: underline;
+}
+.smallLinks A:active {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #3882F1;
+        text-decoration: underline;
+}
+.smallLinks A:hover {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #3882F1;
+        text-decoration: underline;
+}
+.smallLinks A:visited {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #D6D600;
+        text-decoration: underline;
+}
+
+.smallLinksHeading {
+        font-size: 9pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #FFFFFF;
+        background: none;
+}
+
+.smallLinksSubheading {
+        font-size: 9pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #C0C0C0;
+        background: none;
+}
+
+.columnDate {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #FFFFFF;
+}
+
+.siteList {
+        font-size: 8pt;
+        font-family: Arial;
+        color: #ffffff;
+}
+.siteList A {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #dfdf00;
+        text-decoration: none;
+}
+.siteList A:link {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #dfdf00;
+        text-decoration: none;
+}
+.siteList A:active {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #dfdf00;
+        text-decoration: none;
+}
+.siteList A:hover {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #ffffff;
+        text-decoration: none;
+}
+.siteList A:visited {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: bold;
+        color: #dfdf00;
+        text-decoration: none;
+}
+
+.footer {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: normal;
+        color: #FFFFFF;
+        text-decoration: none;
+}
+.footer A {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: normal;
+        color: #FFFFFF;
+        text-decoration: underline;
+}
+.footer A:link {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: normal;
+        color: #FFFFFF;
+        text-decoration: underline;
+}
+.footer A:active {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: normal;
+        color: #FFFFFF;
+        text-decoration: underline;
+}
+.footer A:hover {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: normal;
+        color: #FFFFFF;
+        text-decoration: underline;
+}
+.footer A:visited {
+        font-size: 8pt;
+        font-family: Arial;
+        font-weight: normal;
+        color: #FFFFFF;
+        text-decoration: underline;
+}
+
+
+
+.commentTitle {
+        font-size: 14pt;
+        font-family: Arial;
+	font-weight: bold;
+        color: #FFFFFF;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentBody {
+        font-size: 10pt;
+        font-family: Arial;
+        color: #FFFFFF;
+        background: none;
+}
+
+
+.commentDate {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+}
+
+
+.commentAuthor {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+}
+
+
+
+.commentAuthor A:link{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentAuthor A:visited{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentAuthor A:active{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentAuthor A:hover{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: underline;
+}
+
+
+
+.commentAuthor A:link{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #3882F1;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentIP {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #FFFFFF;
+        background: none;
+}
+
+
+.commentDelete {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #00A800;
+        background: none;
+}
+
+
+
+.commentDelete A:link{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #00A800;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentDelete A:visited{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #00A800;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentDelete A:active{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #00A800;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentDelete A:hover{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #00A800;
+        background: none;
+	text-decoration: underline;
+}
+
+
+
+.commentDelete A:link{
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #00A800;
+        background: none;
+	text-decoration: none;
+}
+
+
+
+.commentField {
+        font-size: 10pt;
+        font-family: Arial;
+        color: #FFFFFF;
+        background: none;
+}
+
+
+
+.chwdnsItemHeading {
+        font-size: 1pt;
+        font-family: Arial;
+        color: #000000;
+}
+
+.chwdnsValueHeading {
+        font-size: 1pt;
+        font-family: Arial;
+        color: #000000;
+}
+
+.chwdnsItem {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #FF9900;
+}
+
+.chwdnsValue {
+        font-size: 7.5pt;
+        font-family: Arial;
+        color: #FFFFFF;
+}

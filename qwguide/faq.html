@@ -1,0 +1,306 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>QuakeWorld for Freshies</title>
+<link href="default.css" type="text/css" rel="stylesheet">
+<style type="text/css">
+.overview { text-decoration: none; color: #006699; font-size: 11px }
+.overview:visited { text-decoration: none; color: #006699; font-size: 11px }
+.overview:hover { text-decoration: none; color: #dd6900; font-size: 11px }
+
+.question {  font-family: arial; font-size: 14px; font-weight: bold; color: #006699 }
+.answer { margin-bottom: 20; margin-top: 5; margin-left: 15; }
+h5 { font-size: 12px; }
+b { font-size: 12px; }
+</style>
+</head>
+<body>
+<table class="content">
+
+<tr><td><h2>Frequently Asked Questions</td>
+</tr><tr><td><hr><br>
+
+Also see the official <a href="http://www.fuhquake.net/faq-general.html" target="_blank">FuhQuake FAQ</a>.
+
+<br><br>
+<div style="background: #eaedf4; padding: 5px; line-height: 13px; border-style: solid; border-width: 1px; border-color: #006699">
+<b>Basics</b>
+<br><a class="overview" href="#play">What do I need in order to play QW?</a>
+<br><a class="overview" href="#cfg">I need a good cfg, and what commands should I know?</a>
+<br><a class="overview" href="#servers">Where can I find servers?</a>
+<br><a class="overview" href="#bunnyhop">How do I bunnyhop?</a>
+<br>
+<br><b>Video/graphics</b>
+<br><a class="overview" href="#gl_resolution">How do I change resolution in OpenGL?</a>
+<br><a class="overview" href="#fbskins">Where can I get fullbright skins and how to use them?</a>
+<br><a class="overview" href="#powerups">How do I disable powerup blends?</a>
+<br><a class="overview" href="#picmip">How do I get low detailed textures?</a>
+<br><a class="overview" href="#gl_lego">How do I make FuhQuake GL look like software in "lego" mode?</a>
+<br><a class="overview" href="#24bit">How do I disable the 24bit textures in FuhQuake GL?</a>
+<br><a class="overview" href="#lit">How do I enable/disable the coloured lightning in FuhQuake GL?</a>
+<br><a class="overview" href="#particles">How do I enable the particle effects in FuhQuake GL?</a>
+<br><a class="overview" href="#weapon_transparent">How do I make my weapon model transparent in FuhQuake GL?</a>
+<br>
+<br><b>Mouse</b>
+<br><a class="overview" href="#mouse_acceleration">How do I turn off mouse acceleration in Windows XP?</a>
+<br><a class="overview" href="#mouse_locking">My mouse keeps locking up and not moving everynow and again, what gives?</a>
+<br><a class="overview" href="#mouse_logitech">My (Logitech) mouse is still behaving a bit shitty, laggy and the buttons don't work too reliably</a>
+<br><a class="overview" href="#mousewheel">How do I get my mousewheel to work in FuhQuake?</a>
+<br>
+<br><b>Common issues</b>
+<br><a class="overview" href="#dinput">The screen turns black or the desktop colors are fucked up after I quit in software mode</a>
+<br><a class="overview" href="#glide">I get "Couldn't find glide2x.dll" or "Could not initialize GL" when I launch QW</a>
+<br><a class="overview" href="#wad">I get "W_LoadWadFile: couldn't load gfx.wad" when I launch QW</a>
+<br><a class="overview" href="#steam">I get "UDP_OpenSocket: bind: Unknown error" when I launch QW</a>
+<br><a class="overview" href="#vsync">I'm only getting ~60 fps even though I have all low quality settings enabled</a>
+<br>
+<br><b>Demos</b>
+<br><a class="overview" href="#find_demos">Where can I find QW demos?</a>
+<br><a class="overview" href="#watch_demos">How can I watch QW demos?</a>
+<br><a class="overview" href="#mvd_download">How do I download a demo from the QW server?</a>
+<br><a class="overview" href="#demo_convert">How do I convert/compress a demo to another format?</a>
+
+<br>
+<br><b>Misc</b>
+<br><a class="overview" href="#ambientsounds">How do I disable ambient sounds in QW?</a>
+<br><a class="overview" href="#qizmo_spectate">How do I observe games through a public Qizmo?</a>
+<br><a class="overview" href="#qizmo">What is Qizmo and how to use it?</a>
+<br><a class="overview" href="#f_">What about all these f_ queries?</a>
+<br><a class="overview" href="#maps">Where can I get custom maps?</a>
+<br><a class="overview" href="#locs">Where can I get .loc files for maps?</a>
+<br><a class="overview" href="#movies">Where can I find nice QW movies?</a>
+<br><a class="overview" href="#morehelp">I am still confused and need more help/information</a>
+</div>
+<br><br>
+<hr>
+<br>
+
+
+<span class="question" id="play">What do I need in order to play QW?</span>
+<div class="answer">
+A great place to start is <a href="http://equake.quakeworld.nu/" target="_blank">eQuake</a>. This is a pack that contains everything you need in order to play (FuhQuake client, configs, maps, textures, tools, scripts, Frogbots, documentation and more). Put together to supply beginners as well as veterans with an easy-to-use QuakeWorld installation.</i>
+</div>
+
+<span class="question" id="cfg">I need a good cfg, and what commands should I know?</span>
+<div class="answer">
+Go to the <a >configs section</a> to find an easy-to-use cfg.
+<br>To see a list of important commands, go <a href="important_commands.html">here</a>.
+</div>
+
+<span class="question" id="servers">Where can I find servers?</span>
+<div class="answer">
+The best way to find servers is with a server browser. <a href="http://www.udpsoft.com/eye/" target="_blank">The All-Seeing Eye</a> is the recommended one that supports QW.
+<br>If you're a lazy bastard and won't bother to install a server browser, you can view a good online browser <a href="http://servu.quakeworld.nu/?a=findserver" target="_blank">here</a>.
+</div>
+
+<span class="question" id="bunnyhop">How do I bunnyhop?</span>
+<div class="answer">
+Bunnyhopping is rather easy if you know how to do it. Unfortunately it is not nearly as easy to explain it but I will try my best.<br>
+The first skill to master is strafe jumping. Strafe jumping is very easy (and people coming form Quake3 will know how to do it). Just hold one of the strafe buttons pressed while jumping and use your mouse to keep jumping forward. In QW you gain a lot of speed by strafe jumping (actually you strafe faster than running forward, thats the reason). Now to bunnyhop you have to start with a strafe jump. After taking off you have to release the forward button. Keep the strafe button pressed. If you now jump again <i>before</i> you land on the ground you will not only keep on jumping forward again but also keep your speed. Doing that is rather easy the tricky part is to gain speed while doing it. In order to gain speed you have to move the mouse a bit into the same direction into which you strafe. If you move too far your jumps will go off so be careful. Try changing the strafe keys in between each jump. It will be easier to keep your intended direction (and its not very usefull to jump around in a circle really). You can gain even more speed after a rocket jump ar by jumping down a slope.<br>
+If you use FuhQuake you can check the speed at which you are at. Type <span class="code">show_speed 1</span> (0 to remove it again). Default maximum running speed is 320, with a strafe jump you can reach over 400, with bunnyhopping you can easily reach 700-800. Values over 1000 are possible but you need lots of space only a few maps offer.
+<br>For a much wider guide to QW's jumping techniques, read <i>Cinclant's</i> excellent <a href="jumping.html">guide to bunny hopping</a>.
+</div>
+
+<hr><br>
+
+
+<span class="question" id="gl_resolution">How do I change resolution in OpenGL?</span>
+<div class="answer">
+Using the command line. Create a shortcut/bat-file with the following command line parameters: <span class="code">[client] -width [x] -height [x] -bpp [x]</span>.
+<br>Example: <span class="code">fuhquake-gl -width 800 -height 600 -bpp 32</span>
+</div>
+
+<span class="question" id="fbskins">Where can I get fullbright skins and how to use them?</span>
+<div class="answer">
+Grab them <a href="ftp://gibbage.mine.nu/skins/fullbrightskins.zip">here</a> (<a href="http://www.fz.se/filarkiv/download.php?file=spel/quake/skins/fullbrightskins.zip">mirror</a>) and extract to qw\skins. Make sure that <span class="code">noskins 2</span> is enabled.
+<br><b>FuhQuake:</b> Set <span class="code">teamskin [skin]</span> and <span class="code">enemyskin [skin]</span>. You can also set individual skins for players who have quad/pent, but it's not really necessary (look in the cfg for more info on that). 
+<br><b>More QuakeWorld:</b> Use <span class="code">tp_skin [teamskin] [enemyskin]</span> (e g <span class="code">tp_skin red white</span>). 
+<br>Most people use a white fullbright skin for enemies and a red one for teammates, this because white is a bit easier to distinguish.
+</div>
+
+<span class="question" id="powerups">How do I disable powerup blends?</span>
+<div class="answer">
+<b>FuhQuake:</b> In software mode use <span class="code">v_quadcshift 0</span> to disable quad screen blending and simarly for <span class="code">v_pentcshift</span>, <span class="code">v_ringcshift</span> and <span class="code">v_suitcshift</span>. <span class="code">v_contentblend 0</span> will disable screen blending when underwater (or slime etc). 
+<br>Note that these variables are more than just 0/1 variables. For example <span class="code">v_quadcshift 0.3</span> will still use quad screen blending, but only by 30% as much as <span class="code">v_quadcshift 1</span>.
+<br><b>More QuakeWorld:</b> Set <span class="code">fps_powerupblend 0</span>.
+</div>
+
+<span class="question" id="picmip">How do I get low detailed textures?</span>
+<div class="answer">
+<b>OpenGL mode:</b> Try experimenting with <span class="code">gl_picmip [1-6]</span> (the higher value, the lesser detail). If you use FuhQuake GL you might also be interested in the custom made <a href="http://www.fuhquake.net/forum/viewtopic.php?t=1528" target="_blank">Simple Quake Textures</a>.
+<br><b>Software mode:</b> Use <span class="code">r_max_size_1 1</span> to enable "simple textures", similiar to the <span class="code">gl_picmip</span> command for OpenGL. Most software users though, play with so called "lego" textures. Just set <span class="code">d_mipcap 3</span> to enable this. You can also get this effect in FuhQuake GL (see below).
+</div>
+
+<span class="question" id="gl_lego">How do I make FuhQuake GL look like software in "lego" mode?</span>
+<div class="answer">
+FuhQuake has inbuilt support for so called <i>Degeneration</i> textures, which make FuhQuake GL look like software Quake with <span class="code">d_mipcap 3</span> enabled. If you don't know what this is, then don't worry about it.
+<br><br>The following alias will enable this effect:
+<br><br><span class="code">alias degeneration-2 "gl_lightmode 2;gl_scaleTurbTextures 0;gl_scaleModelTextures 1;gl_texturemode gl_nearest;gl_externalTextures_bmodels 0;gl_externalTextures_world 0;gl_picmip 0;gl_miptexLevel 3;cvar_reset gl_max_size"</span>
+<br><br>It's also a good idea to create an alias that switches back to normal texture mode, if you'd get tired of all those lego pixels:
+<br><br><span class="code">alias regeneration-1 "gl_lightmode 0;gl_scaleTurbTextures 0;gl_scaleModelTextures 0;gl_texturemode gl_linear_mipmap_nearest;gl_externalTextures_bmodels 1;gl_externalTextures_world  1;gl_picmip 0;gl_miptexLevel 0;cvar_reset gl_max_size"</span>
+</div>
+
+<span class="question" id="24bit">How do I disable the 24bit textures in FuhQuake GL?</span>
+<div class="answer">
+Put <span class="code">-no24bit</span> in the command line.
+</div>
+
+<span class="question" id="lit">How do I enable/disable the coloured lightning in FuhQuake GL?</span>
+<div class="answer">
+With <span class="code">gl_loadlitfiles 0|1</span>.
+</div>
+
+<span class="question" id="particles">How do I enable the particle effects in FuhQuake GL?</span>
+<div class="answer">
+Set all <span class="code">gl_part_*</span> commands to 1.
+</div>
+
+<span class="question" id="weapon_transparent">How do I make my weapon model transparent in FuhQuake GL?</span>
+<div class="answer">
+Change <span class="code">r_drawviewmodel</span> to a value between 1 and 0. Example: <span class="code">r_drawviewmodel 0.5</span>.
+</div>
+
+<hr><br>
+
+
+<span class="question" id="mouse_acceleration">How do I turn off mouse acceleration in Windows XP?</span>
+<div class="answer">
+Download <a href="ftp://gibbage.mine.nu/tools/xpmousefix.zip">this fix</a> (<a href="http://www.fz.se/filarkiv/download.php?file=spel/quake/misc/xpmousefix.zip">mirror</a>) and reboot. You can also try using <span class="code">-noforcemparms -noforcemaccel -noforcespd</span> on your cmdline, or <span class="code">-dinput</span> (has sideaffects).
+</div>
+
+<span class="question" id="mouse_locking">My mouse keeps locking up and not moving everynow and again, what gives?</span>
+<div class="answer">
+Put <span class="code">sys_yieldcpu 1</span> and <span class="code">sys_highpriority 1</span> in your config.
+</div>
+
+<span class="question" id="mouse_logitech">My (Logitech) mouse is still behaving a bit shitty, laggy and the buttons don't work too reliably</span>
+<div class="answer">
+Assign the mousedriver em_exec.exe realtime priority in taskmanager. You can get it to autostart in realtime priority by doing the following:
+<br>Start > Run > msconfig > Startup > Untick "Logi_mwx.exe".
+<br>Now make a batch file (text file with .bat extension) in your windows startup folder with the following:
+<br><span class="code">start /realtime path\to\em_exec.exe</span>
+<br>I.e. something like:
+<br><span class="code">start /realtime c:\progra~1\logitech\mousew~1\system\em_exec.exe</span>
+</div>
+
+<span class="question" id="mousewheel">How do I get my mousewheel to work in FuhQuake?</span>
+<div class="answer">
+You bind things to <span class="code">MWHEELUP</span> and <span class="code">MWHEELDOWN</span> to use the mousewheel. In Win32 clients, if you're mousewheel isn't working even with the <span class="code">-dinput</span> command line parameter enabled, then <span class="code">m_forcewheel 1</span> should fix it. 
+<br>You can get the mouse wheel working in Linux x11 and glx clients too. Read linux.txt (in fuhquake\docs) for more info on this. 
+</div>
+
+<hr><br>
+
+
+<span class="question" id="dinput">The screen turns black or the desktop colors are fucked up after I quit in software mode</span>
+<div class="answer">
+Try adding <span class="code">-dinput</span> to the command line.
+</div>
+
+<span class="question" id="glide">I get "Couldn't find glide2x.dll" or "Could not initialize GL" when I launch QW</span>
+<div class="answer">
+Remove opengl32.dll from your Quake directory.
+</div>
+
+<span class="question" id="wad">I get "W_LoadWadFile: Couldn't load gfx.wad" when I launch QW</span>
+<div class="answer">
+This error often occurs when the main pak0.pak (17.8 MB) is not available to Quake. Check that it exists and that nothing else is using it, and try again.
+<br><br>Note: If this occurs when you're playing a mod that has its own engine, try running it with <span class="code">-game [moddir]</span> on the commandline, because it might not default to its own directory.
+</div>
+
+<span class="question" id="steam">I get "UDP_OpenSocket: bind: Unknown error" when I launch QW</span>
+<div class="answer">
+You're probably running an old version of <a href="http://www.steampowered.com/" target="_blank">Steam</a> on your computer which uses/blocks the default QW port. Update your Steam client or close it temporary.
+</div>
+
+<span class="question" id="vsync">I'm only getting ~60 fps in FuhQuake GL even though I have all low quality settings enabled</span>
+<div class="answer">
+Make sure that <i>Vertical Sync</i> is disabled (<span class="code">vid_vsync 0</span>).
+</div>
+
+<hr><br>
+
+
+<span class="question" id="find_demos">Where can I find QW demos?</span>
+<div class="answer">
+<a href="http://www.challenge-tv.com/" target="_blank">Challenge-TV</a> is the #1 source for QW demos out there, you name it they got it!
+Many of the big leagues/tournaments also host demos on their sites (<a href="http://www.nqr.nu/" target="_blank">NQR</a> and <a href="http://demo.qhlan.org/" target="_blank">QH-LAN</a> for example). Another source for some nice oldschool demos (including reviews) is <a href="http://www.methosq.com/" target="_blank">Methos Quake</a>.
+</div>
+
+<span class="question" id="watch_demos">How can I watch QW demos?</span>
+<div class="answer">
+QW demos come in three formats:
+<ul type="circle">
+<li style="margin-bottom: 5px;"><b>QWD - QuakeWorld Demo</b> - This is the original uncompressed QW demo format. Can be played with any QW client, either via the console (<span class="code">playdemo [demoname.qwd]</span>), or if you run some newer client via the menu ('Multiplayer » Demos' in FuhQuake).
+<li style="margin-bottom: 5px;"><b>QWZ - QuakeWorld (Demo) Zipped</b> - These are standard .qwd demos compressed with <a href="http://www.udpsoft.com/qizmo/" target="_blank">Qizmo</a> to reduce filesize. You will need to have <a href="http://www.udpsoft.com/qizmo/" target="_blank">Qizmo</a> installed and <span class="code">qizmo_dir</span> set to where Qizmo is located, e.g. <span class="code">qizmo_dir qizmo</span> if it's in '../qizmo'. This will only work with FuhQuake & MQWCL, so if you would like to watch .qwz demos with the regular QWCL client you first have to connect to the local Qizmo. You can find more info on how to setup and connect to a local Qizmo <a href="qizmo.html">here</a>. 
+<li><b>MVD - Multi View Demo</b> - These are multiview demos recorded by the server. This is the best and most commonly used format for QW demos. Can be played with most modern QW clients, preferably <a href="http://www.fuhquake.net/" target="_blank">FuhQuake</a> or <a href="http://mqwcl.qhlan.org/" target="_blank">MQWCL</a>. Just go to the menu and select the demo ('Multiplayer » Demos' in FuhQuake) or type <span class="code">playdemo [demoname]</span> in the console. Standard QWD/QWZ demos can also be compressed to this format, but the single POV will remain.<br>
+</ul>
+Demos should be put in the ..\qw\ directory.
+</div>
+
+<span class="question" id="mvd_download">How do I download a demo from the QW server?</span>
+<div class="answer">
+Type <span class="code">cmd dl .</span> at the console to download the latest demo recorded (or <span class="code">cmd dl ..</span> to get the second latest demo). If you want to see a list of all demos on the server you can type <span class="code">cmd dlist</span>, and then <span class="code">cmd dl [number]</span> to get your demo . If you feel that the downloading is going too slow you can try increasing your rate, e.g. <span class="code">rate 10000</span>. Note that only servers that run the <a href="http://qwex.does.it/" target="_blank">Multiview Demo Server (mvdsv)</a> will be able to record demos. 
+</div>
+
+<span class="question" id="demo_convert">How do I convert/compress a demo to another format?</span>
+<div class="answer">
+Download <a href="ftp://gibbage.mine.nu/tools/demotools.zip">these demotools</a> (<a href="http://www.fz.se/filarkiv/download.php?file=spel/quake/tools/demotools.zip">mirror</a>) and extract it somewhere in your Quake directory (e.g. ..\tools\demotools\). Then just place the demo(s) you want to convert in the same directory and run the batch file matching your needs.
+<br><br>Possible conversions:
+<br>QWD to MVD (Run: <span class="code">qwdtools.exe [demo]</span>)
+<br>QWD to QWZ (Run: <span class="code">qizmo.exe -C [demo]</span>)
+<br>QWZ to QWD (Run: <span class="code">qizmo.exe -D [demo]</span>)
+</div>
+
+<hr><br>
+
+
+<span class="question" id="ambientsounds">How do I disable ambient sounds in QW?</span>
+<div class="answer">
+<b>FuhQuake:</b> Set <span class="code">cl_staticSounds 0</span> and <span class="code">s_ambientlevel 0</span> to disable ambient/static sounds.
+<br><b>More QuakeWorld:</b> Set <span class="code">fps_ambientsounds 0</span>.
+</div>
+
+<span class="question" id="qizmo_spectate">How do I observe games through a public Qizmo?</span>
+<div class="answer">
+A <a href="http://equake.quakeworld.nu/qizmo.jpg" target="_blank">picture</a> best explains.
+<br>For further information on Qizmo, go the the <a href="qizmo.html">Qizmo section</a> or read below.
+</div>
+
+<span class="question" id="qizmo">What is Qizmo and how to use it?</span>
+<div class="answer">
+Qizmo is a so called proxy that can change the packets sent between the client and the server. Its main features are compression of the traffic, teamplay enhancements and cheat checks. It has lots of other useful features like a server browser, fun name convertion and FPS-improving settings. Qizmo is shareware and can be downloaded <a href="http://www.udpsoft.com/qizmo/" target="_blank">here</a>. The shareware version can be used for an unlimited time and has no restrictions. When you register it you get an even better compression.<br>
+The best way to start Qizmo is to create a shortcut or batchfile (.bat) with this string: <span class="code">qizmo c:\quake\qwcl.exe</span>. This way you will start up Qizmo and QW at the same time and QW will connect to the Qizmo. This way it will also be possible to check your clients for certain cheats, like hacked models. The next thing to do is to type  <span class="code">.menu bindstd</span> in the console. This will bind
+menu keys to your arrowkeys, enter, backspace, insert, home, pageup, pagedown, end, delete and pause. If you don't like it, change the configuration in the menu.cfg file. Browse the menu and change everything you like. After that go to config and save everything. The next time you connect to that Qizmo with the same name all your settings will be restored.<br> 
+For much more information about using Qizmo, go to the <a href="qizmo.html">Qizmo section</a>.
+</div>
+
+<span class="question" id="f_">What about all these f_ queries?</span>
+<div class="answer">
+The <span class="code">f_</span> queries enable you to check some things out about the other players on the same server. Most of them derives from various proxies like <a href="qizmo.html">Qizmo</a> (the "f_" is a remnant from Qizmo's predecessor <a href="http://www.finnish.allied.quakers.org/proxy/" target="_blank"><b>F</b>AQ Proxy</a>). These queries/commands are important for playing in online competitions because they are the only way to check clients for cheats like hacked client/models/sounds, speed cheat etc. (although they will never provide 100% protection from cheats, they still make cheating much harder). 
+<br>The most important commands are <span class="code">f_modified</span>, <span class="code">f_version</span>, <span class="code">f_speed</span>, and <span class="code">f_server</span>. Go to the <a href="qizmo.html">Qizmo section</a> to see an explanation of each command.
+</div>
+
+<span class="question" id="maps">Where can I get custom maps?</span>
+<div class="answer">
+<a href="http://maps.quakeworld.nu/" target="_blank">maps.quakeworld.nu</a> has an archive with all the maps you'll ever need, including screenshots, textures, lit-files etc. It is recommended though that you get <a href="ftp://gibbage.mine.nu/maps/mappack1.zip">this pack</a> only if want the most common maps that are playable on most servers.
+</div>
+
+<span class="question" id="locs">Where can I get .loc files for maps?</span>
+<div class="answer">
+Get <i>flintheart's</i> <a href="http://maps.quakeworld.nu/locs/" target="_blank">loc collection</a> for FuhQuake. It contains customizable .loc files for all id maps as well as the most popular custom maps. Make sure to read the instructions!
+</div>
+
+<span class="question" id="movies">Where can I find nice QW movies?</span>
+<div class="answer">
+There are a bunch of great QW movies out there. The most popular ones are probably <a href="http://fde.qhlan.org/" target="_blank"><i>Frags Done Extreme 1 & 2</i></a>, <a href="http://www.planetquake.com/dde/" target="_blank"><i>Dag Def Extreme 1 & 2</i></a>, <a href="http://tfde.oztf.com/" target="_blank"><i>TeamFortress Done Extreme 1 & 2</i></a>, <a href="http://gamefiles.blueyonder.co.uk/blueyondergames/trailers/movies/quakeworld/qwre-hq.zip" target="_blank"><i>QuakeWorld Reloaded</i></a>, <a href="http://gamefiles.blueyonder.co.uk/blueyondergames/trailers/movies/quakeworld/bef-hi.zip" target="_blank"><i>Brazilian Extreme Frags</i></a> and <a href="http://gamefiles.blueyonder.co.uk/blueyondergames/trailers/movies/quakeworld/fdsr-hq.avi" target="_blank"><i>Frags Done Satanic 2: Refragged</i></a>. Then there are a bunch of other pretty good movies as well. You can find all QW movies ever released over at <a href="http://gamefiles.blueyonder.co.uk/blueyondergames/trailers/movies/quakeworld/" target="_blank">blueyonder</a>. 
+</div>
+
+<span class="question" id="morehelp">I am still confused and need more help/information</span>
+<div class="answer">
+Just ask us. You can find lots of experienced QW players on IRC. Try #quakeworld or #fuhquake on <a href="http://www.quakenet.org/" target="_blank">QuakeNet</a> or #qwplayers on the ETG network.
+<br>Also check out <a href="external_resources.html">this</a> section for some useful links to more websites/IRC channels offering help about QW.
+</div>
+
+</body>
+</html>

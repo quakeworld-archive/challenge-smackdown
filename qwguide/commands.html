@@ -1,0 +1,256 @@
+<html>
+<head>
+<meta charset="utf-8">
+<title>QuakeWorld for Freshies</title>
+<link href="default.css" type="text/css" rel="stylesheet">
+<style type="text/css">
+.color { margin-left: 50; border-style: solid; border-width: 1px; border-bottom: 0px; width: 135; font-family: monospace; }
+</style>
+</head>
+<body>
+<table class="content">
+<tr><td><h2>Commands & variables</td>
+</tr><tr><td><hr><br>
+
+<h3>The QW console</h3>
+You can change nearly every setting of QW from the game within by typing
+it in the console. You can either reach the console through the menues
+(press escape -> setup -> keybindings -> go to console) or more easily
+by pressing the tilde (~) key (QW always switches to american/english 
+keyboard layout where the tilde key is located on the top left below 
+the escape key).<p>
+
+<h3>General commands & variables</h3>
+Every console command is simply entered at the console (or in your cfg
+file) ,often followed by a value. The often used "bind" command requires
+the key which is to be bound followed by the action or alias to be bound
+to that key. For example if you type BIND W "+FORWARD" you will walk or
+run forward as long as you keep the w key pressed. The meaning of the
+"+" as well as other commands like "alias" will be explained further below
+in the advanced section.<br>
+Here are the most important general QW console commands you should know
+about and which you can put in your own config along with a short 
+explanation:<br>
+(Some of the following settings can also be changed through the menus
+of Quake but not all of them.)<p>
+
+<div class="code">bind w "+forward"<br>
+bind a "+left"<br>
+bind s "+backward"<br>
+bind d "+right"</div><p>
+
+Most people use the WASD keys to move around in first person shooters,
+because they are both near to the keys that select weapons (1 t0 7 and
+0 by default in Quake) and there are lots of other easy to reach keys
+around. Those are often used for teambindings or scripts.<p>
+
+<div class="code">
+bind mouse1 "+attack"<br>
+bind mouse2 "+jump"</div><p>
+
+This is an example how two other important commands can be bound to the
+mouse buttons. It is completely up to you what you bind where but it is
+very common to bind the left mousebutton to attack and the right mousebutton to
+jump. The middle mousebutton is often used for a script. <p>
+
+<h5>Weapon impulses</h5>
+In Quake weapons are selected by <i>impulses</i>. For example typing <span class="code">impulse 2</span>
+would select the Super Shotgun. Each weapon impulse is assigned to a single
+weapon and the number of the impulse if by default bound to the corresponding
+key on the keyboard (not on the numpad!). Weapon impulses become important
+when creating weapon selecting scripts. Here are Quake's weapon impulses:<p>
+
+<span class="code">impulse 1</span> = Axe<br>
+<span class="code">impulse 2</span> = Shotgun<br>
+<span class="code">impulse 3</span> = Super Shotgun<br>
+<span class="code">impulse 4</span> = Nailgun<br>
+<span class="code">impulse 5</span> = Super Nailgun<br>
+<span class="code">impulse 6</span> = Grenade Launcher<br>
+<span class="code">impulse 7</span> = Rocket Launcher<br>
+<span class="code">impulse 10</span> = Next weapon<br>
+<span class="code">impulse 12</span> = Previous weapon<p>
+
+<span class="code">+mlook<br></span>
+Turns on mouselook which is only possible by doing it via console/cfg and
+thereby often confuses new players because they can't find it and it isn't
+turned on by default either.<p>
+
+<span class="code">+speed<br></span>
+Turns on always run, in QW being slow means being dead very soon.
+there is absolutely no need to walk in this game.<p>
+
+<span class="code">name [name]"<br></span>
+Sets your name. It can be up to 11 letters long and will consist of white
+letters only. The colored names can either be created by an external program
+or through the Qizmo proxy (see for explanation elsewhere). <p>
+
+<span class="code">color [x] [y]<br></span>
+Sets both your shirt and pant color to the same type of color if
+you just give one value. Otherwise the first is top and the second
+bottomcolor. The corresponding colors to the codes are the following:<br><br>
+
+<span class="color" style="background: #FFFFFF">&nbsp;0 = white</span><br>
+<span class="color" style="background: #84683D">&nbsp;1 = brown</span><br>
+<span class="color" style="background: #8080A5">&nbsp;2 = light blue</span><br>
+<span class="color" style="background: #636318">&nbsp;3 = olive</span><br>
+<span class="color" style="background: #770303">&nbsp;4 = dark red</span><br>
+<span class="color" style="background: #917718">&nbsp;5 = beige</span><br>
+<span class="color" style="background: #C1715E">&nbsp;6 = pink</span><br>
+<span class="color" style="background: #B2846D">&nbsp;7 = light pink</span><br>
+<span class="color" style="background: #886371">&nbsp;8 = magenta</span><br>
+<span class="color" style="background: #915E6D">&nbsp;9 = violet</span><br>
+<span class="color" style="background: #9D8877">10 = light brown</span><br>
+<span class="color" style="background: #597163">11 = blue-green</span><br>
+<span class="color" style="background: #AD9518">12 = yellow</span><br>
+<span class="color" style="background: #5959B2">13 = blue</span>
+
+<p>
+<span class="code">team [name]</span><br>
+Will set your team for teamgames. A maximum of 4 letters is allowed.
+The teamnames are case sensitive but most people use small letters.<p>
+
+<span class="code">crosshair 0|1|2|3|4|5|6|7</span><br>
+This will change the crosshair. In FuhQuake there are 7 different crosshairs. 0 turns it off.<p>
+
+<span class="code">crosshaircolor [0-255]</span><br>
+The defaultcrosshair color is red. If you prefer another try and play
+around with the values.<p>
+
+<span class="code">sensitivity [x]</span><br>
+This sets your mouse sensitivity. In general the lower the number the
+slower the mouse will move. Values differ from pc setup to setup. While
+10 can be rather slow on some, it can be ultra fast on others. You should
+test and adjust this from within the game.<p>
+
+<span class="code">m_pitch [x]</span><br>
+This controls the speed at which your mouse moves up and down. Most of
+the time the default value (which is 0.022) seems to be good.<p>
+
+<span class="code">m_filter 0|1</span><br>
+Turning on the mouse filter will smooth out the mouse movement. It has some disadvantages such as the fact that it lags mouse movement by 1 frame (14ms at 72fps).  Players with 100hz+ mice shouldn't need it, especially if using -dinput, but it's down to personal preference really.
+<p>
+
+<span class="code">scr_conspeed [x]</span><br>
+This determines the speed with which the console scrolls down. It's good
+to set it to a high value like 5000 because its slow default speed gets
+annoying especially when you are testing and using the console often.<p>
+
+<span class="code">con_notifytime [x]</span><br>
+If you want messages to be displayed for a longer or shorter time play
+around with this setting (default is 3).<p>
+
+<span class="code">fov [x]</span><br>
+This sets the field of view in degrees. The default value is 90 and
+the maximum is 170. The higher the value the more you see which is good
+but the weirder looks the environment wich is not good with values higher
+than 130.<p>
+
+<span class="code">rate [x]</span><br>
+This sets the rate at which your client sends a packet to a server. For
+more detailed information look in the "ping&lag" section. If you use a 
+modem use 2500, 5000 for isdn connections and 10000 (the maximum) for 
+high bandwidth connections.<p>
+
+<span class="code">pushlatency -999</span><br>
+This setting affects the prediction of your client. -999 turned out to
+be a nice setting regardless of your actual latency. More info at <a href="ping_lag.html">ping & lag</a>.<p>
+
+<span class="code">noskins 0|1|2</span><br>
+This turns on and off custom skin support. 0 means no skins are supported
+and every player will use the base skin. 1 means that customskins are 
+supported and will be downloaded from the server. 2 also enables custom
+skins but won't download skins you don't have yet from the server.<p>
+
+<span class="code">cl_sbar 0|1</span><br>
+This lets you switch between the two different styles in which the status bar
+is displayed. In style "0" all the players information is displayed at the
+bottom of the screen. In style "1" only health, armor and ammo of the current
+weapon are  displayed at the bottom. The weapons you collected and the
+ammo for them are displayed on either the right or left side of the screen.
+The display on the bottom will be transparent depending on your viewsize.<p>
+
+<span class="code">cl_hudswap 0|1</span><br>
+Switches the cl_sbar display to the left ro the right side of the display.<p>
+
+<span class="code">viewsize [10-110]</span><br>
+Sets how much of the action is displayed on the screen. The highest
+value will hide some vital information like health, armor, etc. while
+lower values mean more frames per second.<p>
+
+<span class="code">bind tab "+showscores"</span><br>
+The showscores command will display the fragcount and names of all 
+players connected. It also shows their ping, packetloss and time in
+minutes they are connected to the server.<p>
+
+<h3>Advanced commands</h3>
+The following commands are not absolutely necessary but they are useful
+when you want to play QW seriously because they can help you
+to improve your game. Since they are not documented they are also not 
+easy to find and the average user would not even think that they exist.<p>
+
+<span class="code">v_kickroll 0</span><br>
+Turning kickroll to 0 means that you do not lean anymore when you get hit.<p>
+
+<span class="code">v_kickpitch 0</span><br>
+You wont look up a bit anymore when being hit.<p>
+
+<span class="code">v_kicktime 0</span><br>
+Determines how long the kick effects last, in this case 0 seconds of course.<p>
+
+<span class="code">v_idlescale 0</span><br>
+When standing still the view remains idle. A few other commands determines
+how much you pitch forwards, sidewards etc. when this setting is turned to
+"1". Turning it on is not recommended (its off by default btw) except if
+you want to play "drunken quaker". Could also be used to create some sort
+of "screensaver".<p>
+
+<span class="code">cl_rollangle 2.0</span><br>
+<span class="code">cl_rollspeed 200</span><br>
+These two commands determine how far you and the other players lean to the
+left and right when strafing and how fast they straighten out when strafing
+is stopped. The values given here are the default values. Higher angle values
+helps you to predict other players movement. It depends a lot on your personal
+preferences wether you use default or higher values. Just play around a bit
+with them to see which you prefer.<p>
+
+<span class="code">cl_bob 0</span><br>
+This turns off the up and down movement of your weapon (if it is displayed).<p>
+
+<span class="code">cl_forwardspeed 3096</span><br>
+<span class="code">cl_sidespeed 3096</span><br>
+<span class="code">cl_upspeed 3096</span><br>
+<span class="code">cl_backspeed 3096</span><br>
+Setting the speed of the various types of movement to higher values than the
+default ones (200 for forward and backward, 320 for sidespeed) is not of much
+use because the maximum values are determined by the server. But well, you 
+never know :-)<p>
+
+<h3>Building advanced cfgs/scipts/aliases</h3>
+QW has a powerful script language that allows you to built many usefull
+and also not so useful scripts. In this section we will present some of the most
+common scripts and explain how they work.<br>
+First you need to know the how QW's script language works:<p>
+
+The format for binding a key is as follows<p>
+
+<span class="code">bind <key> <command></span><br><br>
+
+Putting a + or - in front of a command will execute it only as long as you keep 
+that key pressed and what happens when you stop pressing that key. The most common
+commands where this is used are the movement commands like "+forward". As long
+as you keep the key pressed you will move forward.<br>
+Commands can not be only those hardcoded into QW but also those defined
+by yourself. Such a command is called an "alias". Basically an alias is a list
+of commands which will be executed one ofter the another and can be bound to a
+single key. Multiple commands must be enclosed by quotation marks and sepereated
+by semicolons. It is possible put an alias into another one.<br>
+Example:<p>
+
+<div class="code">alias myname "name myname;color 4;team abc;exec team.cfg"<br>
+bind n myname</div><p>
+
+This simple alias would change your name, your color, your team and execute another
+config at the same time by simply pressing the n key.<p>
+  
+</body>
+</html>
